@@ -43,3 +43,17 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Signing — never commit keys
+*.jks
+*.keystore
+android/key.properties
+
+# Firebase config — contains project credentials, keep off VCS
+android/app/google-services.json
+
+# Debug symbol splits — keep local only
+build/debug_info/
+
+# Generated transparent placeholder
+assets/transparent.png
